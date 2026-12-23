@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Did you repair ?
+## Notes: Durability, time since last repair, and a reminder when you go raiding.
+## Author: Theophane DOMESTICO
+## Version: 1.2.0
+## SavedVariablesPerCharacter: DidYouRepairDB
+
+DidYouRepair.lua
+History.lua
